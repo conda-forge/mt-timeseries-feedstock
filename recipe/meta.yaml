@@ -1,4 +1,4 @@
-{% set version = "0.0.2" %}
+{% set version = "0.0.4" %}
 {% set python_min = "3.10" %}
 
 package:
@@ -6,8 +6,8 @@ package:
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/m/mt-timeseries/mt_timeseries-{{ version }}.tar.gz
-  sha256: 650e0a30113955018d91991066d4c431160b705fa8f3c19c3a12e559592446f4
+  url: https://files.pythonhosted.org/packages/source/m/mt-timeseries/mt_timeseries-{{ version }}.tar.gz
+  sha256: 75fdda3d4799a1bea7c8770ef8b50024346b0fcaa546b6e60281142b4d4ded58
 
 build:
   noarch: python
